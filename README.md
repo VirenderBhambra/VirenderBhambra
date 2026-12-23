@@ -2,7 +2,7 @@
 
 **Java / Spring Boot developer at BISAG-N, Delhi.** I build backend-heavy web applications with Spring Boot, PostgreSQL and React/Next.js.
 
-[Resume](https://drive.google.com/file/d/126DJL40dBQM3dlxCuqB4fKQ6DX7gf9K2/view?usp=sharing) · [LinkedIn](YOUR_LINKEDIN_URL) · [Email](mailto:3940virenderbhambra@gmail.com)
+[Resume](https://drive.google.com/file/d/126DJL40dBQM3dlxCuqB4fKQ6DX7gf9K2/view?usp=sharing) · [LinkedIn](https://www.linkedin.com/in/virender-bhambra-4911a8135/) · [Email](mailto:3940virenderbhambra@gmail.com)
 
 ## Featured work
 
