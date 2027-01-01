@@ -12,7 +12,6 @@
 - Customer and seller workflows: product discovery, carts, storefronts, catalog and order processing
 - Cashfree checkout with payment verification, webhook processing and payment-status reconciliation
 
-*The source is private. I'm happy to walk through the design.*
 
 ### Training and evaluation platform at BISAG-N
 `Java` `Spring Boot` `Spring Security` `Hibernate/JPA` `PostgreSQL`
@@ -32,5 +31,3 @@
 **Data and infrastructure:** PostgreSQL, AWS EC2, Linux, Nginx, Docker
 
 ---
-
-*Most of my recent work is in private repositories.*
